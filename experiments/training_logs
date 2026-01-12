@@ -1,0 +1,160 @@
+1️⃣ What is a Tensor?
+
+👉 A tensor is just a container for numbers.
+
+Like:
+
+A single number
+A list of numbers
+A table of numbers
+Or many tables stacked together
+
+
+💡 Tensor = data + structure
+
+Real-life analogy
+Real life	Tensor
+One number	Scalar
+Shopping list	Vector
+Excel sheet	Matrix
+Stack of images	4D Tensor
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+2️⃣ Rank (Dimensions) — MOST IMPORTANT CONCEPT
+
+Rank = how many directions your data has
+
+Not size.
+Not quantity.
+Only directions.
+
+🟢 Rank 0 → Scalar (0D Tensor)
+
+Only ONE value
+
+📌 Example:
+
+loss = 0.42
+
+
+🧠 Think:
+
+Temperature
+
+Score
+
+Loss value during training
+
+👉 No direction → just a dot
+
+✅ Scalar = Rank 0
+
+🟢 Rank 1 → Vector (1D Tensor)
+
+A list of values in ONE direction
+
+📌 Example:
+
+[1, 0, 1, 1]
+
+
+🧠 Think:
+
+Labels of a batch
+
+Marks of students
+
+Coordinates (x, y, z)
+
+👉 You move only left ↔ right
+
+✅ Vector = Rank 1
+
+🟢 Rank 2 → Matrix (2D Tensor)
+
+A table (rows + columns)
+
+📌 Example:
+
+[
+  [255, 0, 0],
+  [0, 255, 0],
+  [0, 0, 255]
+]
+
+
+🧠 Think:
+
+Excel sheet
+
+Grayscale image
+
+Dataset (rows = samples, columns = features)
+
+👉 You move:
+
+Left ↔ right
+
+Up ↕ down
+
+✅ Matrix = Rank 2
+
+🟢 Rank 3 → 3D Tensor
+
+A stack of matrices
+
+📌 Example:
+
+Color image (Height × Width × Channels)
+
+🧠 Think:
+
+One RGB image
+
+Video frame
+
+Multiple feature maps
+
+👉 Directions:
+
+Height
+
+Width
+
+Depth (channels)
+
+🟢 Rank 4 → 4D Tensor (VERY IMPORTANT)
+
+A batch of images
+
+📌 Example:
+
+(batch_size, height, width, channels)
+
+
+🧠 Think:
+
+32 images sent to model together
+
+Dataset chunks during training
+
+👉 Directions:
+
+Image count
+
+Height
+
+Width
+
+Color channels
+
+✅ This is what neural networks actually eat
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
